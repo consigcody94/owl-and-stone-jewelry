@@ -1,11 +1,12 @@
 'use client';
 
+import { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import { useCart } from '@/lib/context/CartContext';
 
 export default function Header() {
   const { cart } = useCart();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const itemCount = cart.items.reduce((sum, item) => sum + item.quantity, 0);
 
   return (
@@ -19,7 +20,7 @@ export default function Header() {
             </span>
           </Link>
 
-          {/* Navigation */}
+          {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
             <Link href="/shop" className="text-sm font-medium hover:text-accent-gold transition-colors">
               Shop All
@@ -38,7 +39,7 @@ export default function Header() {
             </Link>
           </nav>
 
-          {/* Cart */}
+          {/* Cart & Mobile Menu Toggle */}
           <div className="flex items-center space-x-4">
             <Link href="/cart" className="relative">
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -50,8 +51,65 @@ export default function Header() {
                 </span>
               )}
             </Link>
+
+            {/* Mobile Menu Button */}
+            <button
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="md:hidden"
+            >
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                {mobileMenuOpen ? (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                ) : (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                )}
+              </svg>
+            </button>
           </div>
         </div>
+
+        {/* Mobile Menu */}
+        {mobileMenuOpen && (
+          <nav className="md:hidden py-4 border-t border-neutral-gray">
+            <div className="flex flex-col space-y-4">
+              <Link
+                href="/shop"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-sm font-medium hover:text-accent-gold transition-colors"
+              >
+                Shop All
+              </Link>
+              <Link
+                href="/collections/rings"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-sm font-medium hover:text-accent-gold transition-colors"
+              >
+                Rings
+              </Link>
+              <Link
+                href="/collections/necklaces"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-sm font-medium hover:text-accent-gold transition-colors"
+              >
+                Necklaces
+              </Link>
+              <Link
+                href="/collections/earrings"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-sm font-medium hover:text-accent-gold transition-colors"
+              >
+                Earrings
+              </Link>
+              <Link
+                href="/collections/bracelets"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-sm font-medium hover:text-accent-gold transition-colors"
+              >
+                Bracelets
+              </Link>
+            </div>
+          </nav>
+        )}
       </div>
     </header>
   );
