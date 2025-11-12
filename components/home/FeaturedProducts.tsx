@@ -27,11 +27,7 @@ export default function FeaturedProducts() {
     hidden: { opacity: 0, y: 50 },
     visible: {
       opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.8,
-        ease: "easeOut"
-      }
+      y: 0
     }
   };
 
@@ -95,7 +91,7 @@ export default function FeaturedProducts() {
               key={product.id}
               variants={itemVariants}
               whileHover={{ y: -8 }}
-              transition={{ duration: 0.4 }}
+              transition={{ duration: 0.8, ease: [0.4, 0, 0.2, 1] }}
             >
               <Link
                 href={`/shop/${product.id}`}
