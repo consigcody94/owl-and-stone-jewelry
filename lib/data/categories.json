@@ -1,0 +1,30 @@
+[
+  {
+    "id": "rings",
+    "name": "Rings",
+    "slug": "rings",
+    "description": "Timeless bands and statement rings crafted with wisdom",
+    "image": "/images/categories/rings.jpg"
+  },
+  {
+    "id": "necklaces",
+    "name": "Necklaces",
+    "slug": "necklaces",
+    "description": "Elegant pendants and chains for every occasion",
+    "image": "/images/categories/necklaces.jpg"
+  },
+  {
+    "id": "earrings",
+    "name": "Earrings",
+    "slug": "earrings",
+    "description": "Delicate studs and statement drops",
+    "image": "/images/categories/earrings.jpg"
+  },
+  {
+    "id": "bracelets",
+    "name": "Bracelets",
+    "slug": "bracelets",
+    "description": "Graceful bracelets and bangles",
+    "image": "/images/categories/bracelets.jpg"
+  }
+]

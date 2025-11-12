@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ring-1",
+    "name": "Eternal Wisdom Band",
+    "description": "A timeless 14k gold band featuring an intricately engraved owl motif, symbolizing wisdom and elegance.",
+    "price": 1299,
+    "images": ["/images/products/ring-1-1.jpg", "/images/products/ring-1-2.jpg"],
+    "category": "rings",
+    "materials": ["14k Gold"],
+    "inStock": true,
+    "featured": true,
+    "variants": {
+      "sizes": ["5", "6", "7", "8", "9"],
+      "metals": ["Yellow Gold", "White Gold", "Rose Gold"]
+    }
+  },
+  {
+    "id": "necklace-1",
+    "name": "Nocturnal Diamond Pendant",
+    "description": "A stunning owl-shaped pendant crafted in white gold, adorned with brilliant-cut diamonds.",
+    "price": 2499,
+    "images": ["/images/products/necklace-1-1.jpg", "/images/products/necklace-1-2.jpg"],
+    "category": "necklaces",
+    "materials": ["18k White Gold", "Diamonds"],
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "earring-1",
+    "name": "Owl Stud Earrings",
+    "description": "Delicate owl stud earrings in rose gold with sapphire eyes, perfect for everyday elegance.",
+    "price": 899,
+    "images": ["/images/products/earring-1-1.jpg"],
+    "category": "earrings",
+    "materials": ["14k Rose Gold", "Sapphire"],
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "bracelet-1",
+    "name": "Stone & Feather Bracelet",
+    "description": "An elegant bracelet featuring alternating gemstones and feather charms in sterling silver.",
+    "price": 649,
+    "images": ["/images/products/bracelet-1-1.jpg"],
+    "category": "bracelets",
+    "materials": ["Sterling Silver", "Mixed Gemstones"],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "ring-2",
+    "name": "Athena Engagement Ring",
+    "description": "A breathtaking solitaire diamond ring with owl-inspired prongs in platinum.",
+    "price": 5999,
+    "images": ["/images/products/ring-2-1.jpg", "/images/products/ring-2-2.jpg"],
+    "category": "rings",
+    "materials": ["Platinum", "Diamond"],
+    "inStock": true,
+    "featured": true,
+    "variants": {
+      "sizes": ["5", "5.5", "6", "6.5", "7", "7.5", "8"]
+    }
+  }
+]
