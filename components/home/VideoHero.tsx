@@ -1,13 +1,10 @@
 export default function VideoHero() {
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      {/* Video Background - Placeholder with gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary-light to-accent-bronze">
-        {/* Note: Replace with actual video when provided */}
-        {/* <video autoPlay loop muted playsInline className="w-full h-full object-cover">
-          <source src="/videos/hero.mp4" type="video/mp4" />
-        </video> */}
-      </div>
+      {/* Video Background */}
+      <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover">
+        <source src="/videos/20251111_2302_01k9v3gxnrfb3ahtpszwcbr220.mp4" type="video/mp4" />
+      </video>
 
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/40" />
