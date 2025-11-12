@@ -22,7 +22,7 @@ export default function VideoHero() {
         playsInline
         className="absolute inset-0 w-full h-full object-cover scale-110 blur-[2px]"
       >
-        <source src="/videos/20251111_2302_01k9v3gxnrfb3ahtpszwcbr220.mp4" type="video/mp4" />
+        <source src="/videos/20251111_2310_01k9v40gk2fdeaza4x9bb21245.mp4" type="video/mp4" />
       </video>
 
       {/* Frosty Glass Overlay */}

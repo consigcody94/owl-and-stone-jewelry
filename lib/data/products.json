@@ -41,7 +41,7 @@
     "name": "Stone & Feather Bracelet",
     "description": "An elegant bracelet featuring alternating gemstones and feather charms in sterling silver.",
     "price": 649,
-    "images": ["/images/products/bracelet-1-1.jpg"],
+    "images": ["/images/products/feather.png"],
     "category": "bracelets",
     "materials": ["Sterling Silver", "Mixed Gemstones"],
     "inStock": true,
