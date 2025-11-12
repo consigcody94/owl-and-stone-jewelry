@@ -8,14 +8,14 @@ interface ProductGridProps {
 export default function ProductGrid({ products }: ProductGridProps) {
   if (products.length === 0) {
     return (
-      <div className="text-center py-12">
-        <p className="text-gray-600">No products found.</p>
+      <div className="text-center py-16 sm:py-20 lg:py-24">
+        <p className="text-neutral-gray text-base sm:text-lg font-serif italic">No products found.</p>
       </div>
     );
   }
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
       {products.map(product => (
         <ProductCard key={product.id} product={product} />
       ))}
