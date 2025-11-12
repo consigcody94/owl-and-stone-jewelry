@@ -1,13 +1,35 @@
+'use client';
+
+import { useEffect, useRef } from 'react';
+
 export default function VideoHero() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.playbackRate = 0.6; // Slow down to 60% speed
+    }
+  }, []);
+
   return (
     <section className="relative h-screen w-full overflow-hidden">
       {/* Video Background */}
-      <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover">
+      <video
+        ref={videoRef}
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute inset-0 w-full h-full object-cover scale-110 blur-[2px]"
+      >
         <source src="/videos/20251111_2302_01k9v3gxnrfb3ahtpszwcbr220.mp4" type="video/mp4" />
       </video>
 
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-black/40" />
+      {/* Frosty Glass Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-black/50 backdrop-blur-[1px]" />
+
+      {/* Additional Dark Overlay for Text Contrast */}
+      <div className="absolute inset-0 bg-black/30" />
 
       {/* Content */}
       <div className="relative h-full flex flex-col items-center justify-center text-center px-4">
