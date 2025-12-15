@@ -1,27 +1,109 @@
-# OWL & STONE - Luxury Jewelry E-Commerce
+<div align="center">
 
-A modern, production-ready luxury jewelry e-commerce demo built with Next.js 14, React, TypeScript, and Tailwind CSS.
+<!-- Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,26,28&height=200&section=header&text=💎%20OWL%20%26%20STONE&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Luxury%20Jewelry%20E-Commerce%20Experience&descAlignY=55&descSize=18"/>
 
-## Features
+<br/>
 
-- **Full-Screen Video Hero** - Stunning homepage with autoplay background video
-- **Product Catalog** - Browse all jewelry with beautiful product cards
-- **Category Pages** - Filter by rings, necklaces, earrings, and bracelets
-- **Product Details** - Detailed product pages with variant selection
-- **Shopping Cart** - Add to cart with localStorage persistence
-- **Checkout Flow** - Complete checkout experience (demo mode)
-- **Responsive Design** - Mobile-first design that works beautifully on all devices
-- **Modern Stack** - Next.js App Router, Server Components, TypeScript
+<!-- Badges Row 1 -->
+<p>
+<a href="#"><img src="https://img.shields.io/badge/Next.js-14.2-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/></a>
+<a href="#"><img src="https://img.shields.io/badge/TypeScript-5+-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Tailwind-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind"/></a>
+</p>
 
-## Tech Stack
+<!-- Badges Row 2 -->
+<p>
+<img src="https://img.shields.io/badge/Video_Hero-✓-d4af37?style=flat-square" alt="Video"/>
+<img src="https://img.shields.io/badge/Shopping_Cart-✓-cd7f32?style=flat-square" alt="Cart"/>
+<img src="https://img.shields.io/badge/Responsive-✓-1a1a1a?style=flat-square" alt="Responsive"/>
+<img src="https://img.shields.io/badge/App_Router-✓-000000?style=flat-square" alt="Router"/>
+</p>
 
-- **Framework:** Next.js 14.2+
-- **Language:** TypeScript 5+
-- **Styling:** Tailwind CSS 3.4+
-- **State Management:** React Context API
-- **Data:** Mock JSON data (easily replaceable with real API)
+<br/>
 
-## Getting Started
+<!-- Tagline Box -->
+<table>
+<tr>
+<td>
+
+```
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║   💎  OWL & STONE: Where elegance meets craftsmanship                       ║
+║                                                                              ║
+║       🎬  Full-screen video hero with autoplay                              ║
+║       🛒  Complete shopping cart with localStorage                           ║
+║       📱  Mobile-first responsive design                                     ║
+║       ⚡  Next.js App Router with Server Components                          ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- Quick Links -->
+[**🚀 Quick Start**](#-getting-started) · [**✨ Features**](#-features) · [**🎨 Customization**](#-customization) · [**📁 Structure**](#-project-structure)
+
+<br/>
+
+</div>
+
+---
+
+<br/>
+
+## ✨ Features
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                    E-COMMERCE FEATURES                          │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  🎬  VIDEO HERO                                                 │
+│      Stunning full-screen autoplay background                   │
+│                                                                 │
+│  🛍️  PRODUCT CATALOG                                            │
+│      Beautiful product cards with hover effects                 │
+│                                                                 │
+│  📂  CATEGORY PAGES                                             │
+│      Rings, necklaces, earrings, bracelets                     │
+│                                                                 │
+│  🔍  PRODUCT DETAILS                                            │
+│      Variant selection, zoom, specifications                    │
+│                                                                 │
+│  🛒  SHOPPING CART                                              │
+│      Add to cart with localStorage persistence                  │
+│                                                                 │
+│  💳  CHECKOUT FLOW                                              │
+│      Complete checkout experience (demo mode)                   │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+### Color Palette
+
+<div align="center">
+
+| Color | Hex | Meaning |
+|:------|:----|:--------|
+| **Primary Black** | `#1a1a1a` | Elegance and sophistication |
+| **Accent Gold** | `#d4af37` | Luxury and prestige |
+| **Accent Bronze** | `#cd7f32` | Warmth and craftsmanship |
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -30,61 +112,70 @@ A modern, production-ready luxury jewelry e-commerce demo built with Next.js 14,
 
 ### Installation
 
-1. Clone the repository
-2. Install dependencies:
-
 ```bash
+# Clone the repository
+git clone https://github.com/consigcody94/owl-and-stone.git
+cd owl-and-stone
+
+# Install dependencies
 npm install
-```
 
-3. Run the development server:
-
-```bash
+# Run development server
 npm run dev
+
+# Open http://localhost:3000
 ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+<br/>
 
-## Project Structure
+---
+
+<br/>
+
+## 📁 Project Structure
 
 ```
-jewel/
-├── app/                    # Next.js App Router pages
-│   ├── page.tsx           # Homepage
-│   ├── shop/              # Product listing and detail pages
-│   ├── collections/       # Category pages
-│   ├── cart/              # Shopping cart
-│   └── checkout/          # Checkout flow
-├── components/             # React components
-│   ├── layout/            # Header, Footer
-│   ├── home/              # Homepage components
-│   ├── product/           # Product components
-│   └── cart/              # Cart components
-├── lib/
-│   ├── data/              # Mock data (products, categories)
-│   ├── context/           # React Context (CartContext)
-│   └── types/             # TypeScript types
-└── public/                # Static assets
+┌─────────────────────────────────────────────────────────────────┐
+│                    PROJECT ARCHITECTURE                         │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  owl-and-stone/                                                 │
+│  ├── app/                    # Next.js App Router              │
+│  │   ├── page.tsx           # Homepage with video hero         │
+│  │   ├── shop/              # Product listing & details        │
+│  │   ├── collections/       # Category pages                   │
+│  │   ├── cart/              # Shopping cart                    │
+│  │   └── checkout/          # Checkout flow                    │
+│  │                                                              │
+│  ├── components/             # React components                │
+│  │   ├── layout/            # Header, Footer                   │
+│  │   ├── home/              # VideoHero, Featured              │
+│  │   ├── product/           # ProductCard, Gallery             │
+│  │   └── cart/              # CartItem, CartSummary            │
+│  │                                                              │
+│  ├── lib/                                                       │
+│  │   ├── data/              # products.json, categories        │
+│  │   ├── context/           # CartContext                      │
+│  │   └── types/             # TypeScript definitions           │
+│  │                                                              │
+│  └── public/                 # Static assets                   │
+│      ├── images/products/   # Product images                   │
+│      └── videos/            # Hero video                       │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
 ```
 
-## Adding Real Images
+<br/>
 
-To add product images:
+---
 
-1. Place images in `public/images/products/`
-2. Update the `images` array in `lib/data/products.json`
-3. Images will automatically be optimized by Next.js
+<br/>
 
-For the hero video:
-
-1. Place video file in `public/videos/hero.mp4`
-2. Uncomment the video tag in `components/home/VideoHero.tsx`
-
-## Customization
+## 🎨 Customization
 
 ### Brand Colors
 
-Edit `tailwind.config.ts` to change the color scheme:
+Edit `tailwind.config.ts`:
 
 ```typescript
 colors: {
@@ -96,31 +187,98 @@ colors: {
 }
 ```
 
-### Mock Data
+### Adding Products
 
-Edit `lib/data/products.json` to add or modify products.
+Edit `lib/data/products.json`:
 
-## Building for Production
-
-```bash
-npm run build
-npm start
+```json
+{
+  "id": "ring-001",
+  "name": "Diamond Eternity Ring",
+  "price": 2499,
+  "category": "rings",
+  "images": ["/images/products/ring-001.jpg"]
+}
 ```
 
-## Future Enhancements
+### Hero Video
 
-- Connect to real backend API
-- Implement authentication with NextAuth
-- Integrate payment processing (Stripe, PayPal)
-- Add product search and advanced filters
-- Implement wishlist functionality
-- Add user accounts and order history
-- Set up CMS for content management
+1. Place video in `public/videos/hero.mp4`
+2. Uncomment video tag in `components/home/VideoHero.tsx`
 
-## License
+<br/>
 
-This is a demo project for client presentation purposes.
+---
 
-## Contact
+<br/>
 
-For questions or inquiries, please contact the development team.
+## 📝 Scripts
+
+```bash
+npm run dev    # Start development server
+npm run build  # Build for production
+npm run start  # Start production server
+npm run lint   # Run ESLint
+```
+
+<br/>
+
+---
+
+<br/>
+
+## 🔮 Future Enhancements
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                    ROADMAP                                      │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  ☐  Backend API integration                                    │
+│  ☐  NextAuth authentication                                    │
+│  ☐  Stripe/PayPal payment processing                           │
+│  ☐  Product search and advanced filters                        │
+│  ☐  Wishlist functionality                                      │
+│  ☐  User accounts and order history                            │
+│  ☐  CMS for content management                                 │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+<br/>
+
+---
+
+<br/>
+
+## 📄 License
+
+<div align="center">
+
+Demo project for client presentation purposes.
+
+**© Owl & Stone**
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,26,28&height=100&section=footer"/>
+
+<br/>
+
+**💎 Owl & Stone** — *Where elegance meets craftsmanship*
+
+<br/>
+
+*"True luxury is attention to detail."*
+
+<br/>
+
+[⬆ Back to Top](#-owl--stone)
+
+</div>
